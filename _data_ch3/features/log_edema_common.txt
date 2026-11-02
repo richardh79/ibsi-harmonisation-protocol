@@ -1,0 +1,51 @@
+common 0.5 STS_001 205
+common 0.5 STS_002 205
+common 0.5 STS_003 205
+common 0.5 STS_004 skipped: ROI absent
+common 0.5 STS_005 205
+common 0.5 STS_006 skipped: ROI absent
+common 0.5 STS_007 skipped: ROI absent
+common 0.5 STS_008 skipped: ROI absent
+common 0.5 STS_009 205
+common 0.5 STS_010 205
+common 0.5 STS_011 205
+common 0.5 STS_012 205
+common 0.5 STS_013 skipped: ROI absent
+common 0.5 STS_014 205
+common 0.5 STS_015 205
+common 0.5 STS_016 205
+common 0.5 STS_017 skipped: ROI absent
+common 0.5 STS_018 skipped: ROI absent
+common 0.5 STS_019 skipped: ROI absent
+common 0.5 STS_020 205
+common 0.5 STS_021 205
+common 0.5 STS_022 205
+common 0.5 STS_023 205
+common 0.5 STS_024 205
+common 0.5 STS_025 skipped: ROI absent
+common 0.5 STS_026 skipped: ROI absent
+common 0.5 STS_027 205
+common 0.5 STS_028 skipped: ROI absent
+common 0.5 STS_029 205
+common 0.5 STS_030 205
+common 0.5 STS_031 205
+common 0.5 STS_032 205
+common 0.5 STS_033 205
+common 0.5 STS_034 205
+common 0.5 STS_035 skipped: ROI absent
+common 0.5 STS_036 205
+common 0.5 STS_037 205
+common 0.5 STS_038 205
+common 0.5 STS_039 205
+common 0.5 STS_040 skipped: ROI absent
+common 0.5 STS_041 205
+common 0.5 STS_042 205
+common 0.5 STS_043 skipped: ROI absent
+common 0.5 STS_044 skipped: ROI absent
+common 0.5 STS_045 skipped: ROI absent
+common 0.5 STS_047 skipped: ROI absent
+common 0.5 STS_048 205
+common 0.5 STS_049 skipped: ROI absent
+common 0.5 STS_050 205
+common 0.5 STS_051 skipped: ROI absent
+done

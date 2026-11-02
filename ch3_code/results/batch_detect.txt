@@ -1,0 +1,11 @@
+_env_ch3\Lib\site-packages\scipy\stats\_morestats.py:3686: RuntimeWarning: divide by zero encountered in scalar divide
+  statistic = sum(ni_ * (Aibar_ - abar)**2 for ni_, Aibar_ in zip(ni, Aibar)) / V2
+_env_ch3\Lib\site-packages\scipy\stats\_morestats.py:3686: RuntimeWarning: divide by zero encountered in scalar divide
+  statistic = sum(ni_ * (Aibar_ - abar)**2 for ni_, Aibar_ in zip(ni, Aibar)) / V2
+common_fbs0.1      features  168  significant at q=0.05:    0  median epsilon-squared 0.042  max 0.117  control detected: n/a (constant)  dispersion differences at q=0.05: 0
+common_fbs0.5      features  168  significant at q=0.05:    0  median epsilon-squared 0.044  max 0.163  control detected: n/a (constant)  dispersion differences at q=0.05: 4
+common_fbs0.5_GTV_Edema features  168  significant at q=0.05:    0  median epsilon-squared 0.037  max 0.159  control detected: n/a (constant)  dispersion differences at q=0.05: 0
+native_fbs0.1      features  168  significant at q=0.05:    0  median epsilon-squared 0.037  max 0.209  control detected: True  dispersion differences at q=0.05: 0
+native_fbs0.5      features  168  significant at q=0.05:    0  median epsilon-squared 0.040  max 0.209  control detected: True  dispersion differences at q=0.05: 1
+native_fbs0.5_GTV_Edema features  168  significant at q=0.05:    0  median epsilon-squared 0.031  max 0.160  control detected: True  dispersion differences at q=0.05: 0
+no feature significant after correction in any configuration

@@ -1,0 +1,15 @@
+features 168, patients 50, batches {'3.90625': np.int64(11), '4.6875': np.int64(8), '5.46875': np.int64(31)}; failed fold fits 0
+                                                         data  eps_median  eps_max
+                                                 unharmonised      0.0398   0.2090
+          ComBat in-sample (fit and apply on all; optimistic)      0.0110   0.1347
+ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0098   0.0937
+median per-patient change after cross-fitted ComBat: 0.058 feature SDs
+features with a dispersion difference (Fligner-Killeen, BH q 0.05): 1 before, 0 after cross-fitted ComBat (median over repeats)
+no transform
+features whose batch effect grew after cross-fitted ComBat: 16 of 168
+                            feature  eps_raw  eps_crossfit_median  skewness  worsened
+ cm_clust_prom_d1_3d_v_mrg_fbs_w0.5    0.086                0.088     2.402      True
+              dzm_ldlge_3d_fbs_w0.5    0.094                0.082     2.140     False
+        rlm_lrlge_3d_v_mrg_fbs_w0.5    0.018                0.077     2.621      True
+cm_clust_shade_d1_3d_v_mrg_fbs_w0.5    0.037                0.063     2.879      True
+      ngl_hdlge_d1_a0.0_3d_fbs_w0.5    0.011                0.063     2.616      True

@@ -1,0 +1,4 @@
+data,eps_median,eps_max
+unharmonised,0.036797406625862616,0.20900891734993077
+ComBat in-sample (fit and apply on all; optimistic),0.012060472423649946,0.3757065054760907
+"ComBat cross-fitted, 5-fold x 20 repeats, median over repeats",0.01174684829943698,0.0764089976166415

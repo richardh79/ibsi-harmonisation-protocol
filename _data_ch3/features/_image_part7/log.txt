@@ -1,0 +1,6 @@
+image STS_008 (24, 205)
+image STS_018 (24, 205)
+image STS_028 (24, 205)
+image STS_038 (24, 205)
+image STS_049 (24, 205)
+done

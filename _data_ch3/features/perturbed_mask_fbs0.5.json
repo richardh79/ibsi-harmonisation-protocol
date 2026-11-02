@@ -1,0 +1,15 @@
+{
+ "chain": "mask",
+ "bin_width_suv": 0.5,
+ "lower_bound_suv": 0.0,
+ "common_spacing_mm": 5.46875,
+ "roi": "GTV_Mass",
+ "n_patients": 50,
+ "rows": 450,
+ "volume_adaptation_fractions": [
+  -0.2,
+  0.0,
+  0.2
+ ],
+ "contour_randomisation_repetitions": 3
+}

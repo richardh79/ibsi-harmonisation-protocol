@@ -1,0 +1,20 @@
+native_fbs0.5                                                           data  eps_median  eps_max
+native_fbs0.5                                                   unharmonised      0.0396   0.2090
+native_fbs0.5            ComBat in-sample (fit and apply on all; optimistic)      0.0108   0.1395
+native_fbs0.5  ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0092   0.0944
+native_fbs0.5  median per-patient change after cross-fitted ComBat: 0.058 feature SDs
+common_fbs0.5                                                           data  eps_median  eps_max
+common_fbs0.5                                                   unharmonised      0.0423   0.1629
+common_fbs0.5            ComBat in-sample (fit and apply on all; optimistic)      0.0120   0.1394
+common_fbs0.5  ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0106   0.1107
+common_fbs0.5  median per-patient change after cross-fitted ComBat: 0.069 feature SDs
+native_fbs0.1                                                           data  eps_median  eps_max
+native_fbs0.1                                                   unharmonised      0.0366   0.2090
+native_fbs0.1            ComBat in-sample (fit and apply on all; optimistic)      0.0117   0.3796
+native_fbs0.1  ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0103   0.3011
+native_fbs0.1  median per-patient change after cross-fitted ComBat: 0.054 feature SDs
+common_fbs0.1                                                           data  eps_median  eps_max
+common_fbs0.1                                                   unharmonised      0.0415   0.1173
+common_fbs0.1            ComBat in-sample (fit and apply on all; optimistic)      0.0137   0.4205
+common_fbs0.1  ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0118   0.3675
+common_fbs0.1  median per-patient change after cross-fitted ComBat: 0.067 feature SDs

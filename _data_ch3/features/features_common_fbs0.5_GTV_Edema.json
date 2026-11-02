@@ -1,0 +1,32 @@
+{
+ "arm": "common",
+ "bin_width_suv": 0.5,
+ "lower_bound_suv": 0.0,
+ "common_spacing_mm": 5.46875,
+ "roi": "GTV_Edema",
+ "skipped": [
+  "STS_004",
+  "STS_006",
+  "STS_007",
+  "STS_008",
+  "STS_013",
+  "STS_017",
+  "STS_018",
+  "STS_019",
+  "STS_025",
+  "STS_026",
+  "STS_028",
+  "STS_035",
+  "STS_040",
+  "STS_043",
+  "STS_044",
+  "STS_045",
+  "STS_047",
+  "STS_049",
+  "STS_051"
+ ],
+ "families": "all IBSI 1, 3D merged",
+ "moran_geary": "exact",
+ "n_patients": 31,
+ "n_columns": 205
+}

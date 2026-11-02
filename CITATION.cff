@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the chapter."
+title: "Feature harmonisation, reproducibility and IBSI: worked example"
+authors:
+  - family-names: "Al Mopti"
+    given-names: "Abdulrahman Nasser"
+    affiliation: "Department of Radiological Sciences, College of Applied Medical Sciences, Najran University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-02"

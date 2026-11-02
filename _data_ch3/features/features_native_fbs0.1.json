@@ -1,0 +1,11 @@
+{
+ "arm": "native",
+ "bin_width_suv": 0.1,
+ "lower_bound_suv": 0.0,
+ "common_spacing_mm": null,
+ "roi": "GTV_Mass",
+ "families": "all IBSI 1, 3D merged",
+ "moran_geary": "exact",
+ "n_patients": 50,
+ "n_columns": 205
+}

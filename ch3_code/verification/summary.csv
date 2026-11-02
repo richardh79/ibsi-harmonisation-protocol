@@ -1,0 +1,7 @@
+run,match,mismatch,no reference value / not computed,diagnostic not exported
+ct_a,344,2,5,60
+ct_c,208,2,5,60
+ct_c_exact,210,0,5,60
+ct_d,208,2,5,60
+ct_e,208,2,5,60
+digital,482,0,5,0

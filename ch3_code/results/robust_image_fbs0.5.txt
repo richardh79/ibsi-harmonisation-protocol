@@ -1,0 +1,21 @@
+ch3_code\robustness.py:46: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['_rep'] = d.groupby('patient').cumcount()
+perturbed_image_fbs0.5.csv: 50 patients x 24 perturbed versions, 168 features, ICC(1,1), threshold 0.9 on the 95% CI
+robustness
+robust           158
+indeterminate      6
+non-robust         4
+robustness  indeterminate  non-robust  robust
+family                                       
+cm                      0           0      25
+dzm                     1           0      15
+ih                      1           1      21
+ivh                     0           1       5
+loc                     0           0       2
+morph                   4           0      21
+ngl                     0           0      16
+ngt                     0           0       5
+rlm                     0           0      16
+stat                    0           0      18
+szm                     0           2      14
+median within-patient CV (positive features): 0.038

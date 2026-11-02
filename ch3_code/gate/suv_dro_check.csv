@@ -1,0 +1,59 @@
+section,id,expected_min_med_max,independent,independent_verdict,mirp,mirp_verdict
+default,DRO_0_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+rescale,DRO_1_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+units,DRO_2_0,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+units,DRO_2_1_0,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1999,1.0000,4.0000",pass
+units,DRO_2_1_1,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1999,1.0000,3.9999",pass
+units,DRO_2_1_2,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.2000,0.9999,3.9999",pass
+units,DRO_2_2_0,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1992,1.0000,4.0000",pass
+units,DRO_2_2_1,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1981,0.9989,4.0000",pass
+units,DRO_2_2_2,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1997,0.9985,4.0000",pass
+units,DRO_2_3,0.20/1.00/4.00,REFUSED: Units 'CM2ML' outside the BQML pathway,refused (outside pathway),"0.2000,0.9999,3.9997",pass
+units,DRO_2_4,0.20/1.00/4.00,REFUSED: Units 'CNTS' outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+units,DRO_2_5,0.20/1.00/4.00,REFUSED: Units 'CNTS' outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+units,DRO_2_6_0,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1999,1.0001,4.0002",pass
+units,DRO_2_6_1,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1998,0.9997,3.9997",pass
+units,DRO_2_6_2,0.20/1.00/4.00,REFUSED: Units 'GML' outside the BQML pathway,refused (outside pathway),"0.1995,0.9996,3.9996",pass
+dose,DRO_3_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_1,0.20/1.00/4.00,REFUSED: DecayCorrection 'ADMIN' outside the START pathway,refused (outside pathway),"0.1999,0.9999,4.0000",pass
+dose,DRO_3_2_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_2_1,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_2_2,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_2_3,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_3_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_3_1,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+dose,DRO_3_4_0,0.20/1.00/4.00,REFUSED: DecayCorrection 'NONE' outside the START pathway,refused (outside pathway),"0.2000,1.0001,4.0004",pass
+dose,DRO_3_4_1,0.20/1.00/4.00,REFUSED: DecayCorrection 'NONE' outside the START pathway,refused (outside pathway),"0.2000,1.0001,4.0004",pass
+dose,DRO_3_4_2,0.20/1.00/4.00,REFUSED: Units 'CNTS' outside the BQML pathway,refused (outside pathway),"0.2000,1.0001,4.0004",pass
+dose,DRO_3_4_3,0.20/1.00/4.00,REFUSED: DecayCorrection 'NONE' outside the START pathway,refused (outside pathway),"0.2000,1.0001,4.0004",pass
+dose,DRO_3_5_0,0.20/1.00/4.00,"0.1997,0.9998,3.9998",pass,"0.1997,0.9998,3.9998",pass
+dose,DRO_3_5_1,0.20/1.00/4.00,"0.1997,0.9998,3.9998",pass,"0.1997,0.9998,3.9998",pass
+dose,DRO_3_5_2,0.20/1.00/4.00,"0.1997,0.9998,3.9998",pass,"0.1997,0.9998,3.9998",pass
+dose,DRO_3_5_3,0.20/1.00/4.00,"0.1997,0.9998,3.9998",pass,"0.1997,0.9998,3.9998",pass
+admintime,DRO_4_0,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+admintime,DRO_4_1,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+admintime,DRO_4_2,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+admintime,DRO_4_3,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+admintime,DRO_4_4,0.20/1.00/4.00,"0.2000,1.0000,4.0000",pass,"0.2000,1.0000,4.0000",pass
+admintime,DRO_4_5,0.20/1.00/4.00,"0.1998,0.9998,3.9997",pass,"0.1998,0.9998,3.9997",pass
+halflife,DRO_5_0,0.20/1.00/4.00,"0.1998,1.0000,4.0001",pass,"0.1998,1.0000,4.0001",pass
+enhanced,DRO_7_0_0,0.20/1.00/4.00,REFUSED: Units None outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+enhanced,DRO_7_1_0,0.20/1.00/4.00,REFUSED: Units None outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+enhanced,DRO_7_2_0,0.20/1.00/4.00,REFUSED: Units None outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+enhanced,DRO_7_3_0,0.20/1.00/4.00,REFUSED: Units None outside the BQML pathway,refused (outside pathway),"0.2000,1.0000,4.0000",pass
+enhanced,DRO_7_3_1,0.20/1.00/4.00,REFUSED: Units None outside the BQML pathway,refused (outside pathway),"0.2000,1.0001,4.0004",pass
+units,DRO_error_2_0,ERROR/ERROR/ERROR,"REFUSED: missing dose, half-life or weight: 'FileDataset' object has no attribute 'PatientWeight'",pass (refused),"REFUSED: ValueError: Patient weight (0x0010, 0x1030) was missing. SUV normalisation is not possible. ",pass (refused)
+units,DRO_error_2_1,ERROR/ERROR/ERROR,"REFUSED: non-positive dose, half-life or weight",pass (refused),"REFUSED: ValueError: Patient weight (0x0010, 0x1030) was not positive (0.0). SUV normalisation is not",pass (refused)
+units,DRO_error_2_2,ERROR/ERROR/ERROR,REFUSED: Units 'GML' outside the BQML pathway,pass (refused),"REFUSED: ValueError: Patient Sex (0x0010, 0x0040) was not recognised (None. SUV normalisation (ideal_",pass (refused)
+units,DRO_error_2_3,ERROR/ERROR/ERROR,REFUSED: Units 'GML' outside the BQML pathway,pass (refused),"REFUSED: ValueError: Patient Sex (0x0010, 0x0040) was not recognised (X. SUV normalisation (ideal_bod",pass (refused)
+units,DRO_error_2_4,ERROR/ERROR/ERROR,REFUSED: Units 'GML' outside the BQML pathway,pass (refused),"REFUSED: ValueError: Patient Size (0x0010, 0x1020) was missing. SUV normalisation is not possible. [{",pass (refused)
+units,DRO_error_2_5,ERROR/ERROR/ERROR,REFUSED: Units 'GML' outside the BQML pathway,pass (refused),"REFUSED: ValueError: Patient Size (0x0010, 0x1020) was not positive (0.0). SUV normalisation is not p",pass (refused)
+units,DRO_error_2_6,ERROR/ERROR/ERROR,REFUSED: Units 'CNTS' outside the BQML pathway,pass (refused),REFUSED: ValueError: Cannot convert CPS units to GML. Philips activity concentration scale factor (70,pass (refused)
+units,DRO_error_2_7,ERROR/ERROR/ERROR,REFUSED: Units 'PROPCNTS' outside the BQML pathway,pass (refused),REFUSED: NotImplementedError: Conversion factor for converting PROPCNTS to g/ml is not implemented. [{'sample_,pass (refused)
+dose,DRO_error_3_0,ERROR/ERROR/ERROR,"REFUSED: missing dose, half-life or weight: 'Dataset' object has no attribute 'RadionuclideTotalDose'",pass (refused),"REFUSED: ValueError: Radionuclide Total Dose (0x0018, 0x1074) was missing. SUV normalisation is not p",pass (refused)
+dose,DRO_error_3_1,ERROR/ERROR/ERROR,"REFUSED: non-positive dose, half-life or weight",pass (refused),"REFUSED: ValueError: Radionuclide Total Dose (0x0018, 0x1074) was not positive (-368080000.0). SUV no",pass (refused)
+dose,DRO_error_3_2,ERROR/ERROR/ERROR,REFUSED: Actual Frame Duration absent and not GE,pass (refused),REFUSED: ValueError: Frame duration cannot be determined from DICOM metadata. [{'sample_name': 'DRO_e,pass (refused)
+admintime,DRO_error_4_0,ERROR/ERROR/ERROR,REFUSED: no administration time,pass (refused),REFUSED: ValueError: Radiopharmaceutical start time cannot be determined from DICOM metadata. [{'samp,pass (refused)
+admintime,DRO_error_4_1,ERROR/ERROR/ERROR,REFUSED: administration date unknown for a long-lived radionuclide,pass (refused),"REFUSED: ValueError: Radiopharmaceutical Start DateTime (0x0018, 0x1078) was missing. Radiopharmaceut",pass (refused)
+admintime,DRO_error_4_2,ERROR/ERROR/ERROR,REFUSED: administration datetime implausible for a long-lived radionuclide,pass (refused),REFUSED: ValueError: Administration time 1960-12-29 11:00:00 occurred long (> 2 half-lives) before ac,pass (refused)
+halflife,DRO_error_5_0,ERROR/ERROR/ERROR,"REFUSED: missing dose, half-life or weight: 'Dataset' object has no attribute 'RadionuclideHalfLife'",pass (refused),"REFUSED: ValueError: Radionuclide half-life (0x0018, 0x1075) was missing in the Radiopharmaceutical i",pass (refused)

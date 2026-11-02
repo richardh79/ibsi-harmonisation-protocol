@@ -1,0 +1,20 @@
+features 168, patients 47, batches {'3.90625': np.int64(9), '4.6875': np.int64(7), '5.46875': np.int64(31)}; failed fold fits 0
+                                                         data  eps_median  eps_max
+                                                 unharmonised      0.0451   0.1721
+          ComBat in-sample (fit and apply on all; optimistic)      0.0092   0.1180
+ComBat cross-fitted, 5-fold x 20 repeats, median over repeats      0.0105   0.0658
+median per-patient change after cross-fitted ComBat: 0.073 feature SDs
+features with a dispersion difference (Fligner-Killeen, BH q 0.05): 1 before, 0 after cross-fitted ComBat (median over repeats)
+log transform for skewness > 1.0, eligibility from training folds; held-out values harmonised by the plain fallback: 20
+protected covariate Grade (indicator of 'High'): median standardised contrast 0.484 before, 0.491 after cross-fitted ComBat
+  within stratum Grade=0: epsilon-squared median 0.264, max 0.439 before; 0.162 and 0.379 after (median over repeats)
+  within stratum Grade=1: epsilon-squared median 0.046, max 0.287 before; 0.023 and 0.246 after (median over repeats)
+  within stratum Grade=0: dispersion differences (Fligner-Killeen, BH q 0.05) 0 before, 0 after (median over repeats)
+  within stratum Grade=1: dispersion differences (Fligner-Killeen, BH q 0.05) 1 before, 0 after (median over repeats)
+features whose batch effect grew after cross-fitted ComBat: 11 of 168
+                            feature  eps_raw  eps_crossfit_median  skewness  worsened
+cm_clust_shade_d1_3d_v_mrg_fbs_w0.5    0.064                0.066     2.849      True
+              dzm_ldlge_3d_fbs_w0.5    0.106                0.053     2.069     False
+              szm_szlge_3d_fbs_w0.5    0.088                0.047     1.664     False
+                            ivh_v90    0.172                0.042     2.293     False
+              dzm_sdlge_3d_fbs_w0.5    0.083                0.040     1.633     False

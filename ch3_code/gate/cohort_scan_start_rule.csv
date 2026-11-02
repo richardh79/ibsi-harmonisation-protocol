@@ -1,0 +1,52 @@
+patient,rule,uptake_min
+STS_001,acquisition equals series datetime,45.2
+STS_002,back-computed from acquisition and frame timing,67.0
+STS_003,back-computed from acquisition and frame timing,60.8
+STS_004,acquisition equals series datetime,101.3
+STS_005,back-computed from acquisition and frame timing,57.6
+STS_006,acquisition equals series datetime,93.2
+STS_007,acquisition equals series datetime,91.5
+STS_008,acquisition equals series datetime,65.6
+STS_009,back-computed from acquisition and frame timing,91.8
+STS_010,back-computed from acquisition and frame timing,95.1
+STS_011,back-computed from acquisition and frame timing,72.5
+STS_012,back-computed from acquisition and frame timing,78.3
+STS_013,acquisition equals series datetime,85.8
+STS_014,back-computed from acquisition and frame timing,99.5
+STS_015,back-computed from acquisition and frame timing,55.5
+STS_016,back-computed from acquisition and frame timing,91.8
+STS_017,acquisition equals series datetime,195.0
+STS_018,back-computed from acquisition and frame timing,98.3
+STS_019,acquisition equals series datetime,111.2
+STS_020,back-computed from acquisition and frame timing,72.9
+STS_021,back-computed from acquisition and frame timing,104.7
+STS_022,back-computed from acquisition and frame timing,86.2
+STS_023,back-computed from acquisition and frame timing,108.6
+STS_024,back-computed from acquisition and frame timing,88.1
+STS_025,acquisition equals series datetime,96.4
+STS_026,acquisition equals series datetime,56.1
+STS_027,back-computed from acquisition and frame timing,104.8
+STS_028,back-computed from acquisition and frame timing,119.9
+STS_029,back-computed from acquisition and frame timing,69.7
+STS_030,back-computed from acquisition and frame timing,102.0
+STS_031,back-computed from acquisition and frame timing,65.7
+STS_032,acquisition equals series datetime,99.3
+STS_033,back-computed from acquisition and frame timing,158.4
+STS_034,back-computed from acquisition and frame timing,99.5
+STS_035,back-computed from acquisition and frame timing,82.6
+STS_036,acquisition equals series datetime,55.1
+STS_037,back-computed from acquisition and frame timing,62.0
+STS_038,back-computed from acquisition and frame timing,98.1
+STS_039,back-computed from acquisition and frame timing,101.2
+STS_040,acquisition equals series datetime,104.6
+STS_041,back-computed from acquisition and frame timing,115.8
+STS_042,back-computed from acquisition and frame timing,88.0
+STS_043,acquisition equals series datetime,105.3
+STS_044,acquisition equals series datetime,82.6
+STS_045,acquisition equals series datetime,142.5
+STS_046,acquisition equals series datetime,93.8
+STS_047,acquisition equals series datetime,102.6
+STS_048,back-computed from acquisition and frame timing,118.2
+STS_049,back-computed from acquisition and frame timing,111.2
+STS_050,back-computed from acquisition and frame timing,99.8
+STS_051,acquisition equals series datetime,93.1

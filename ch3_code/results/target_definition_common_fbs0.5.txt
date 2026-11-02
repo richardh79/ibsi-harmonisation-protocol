@@ -1,0 +1,12 @@
+ch3_code\robustness.py:76: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats = [f for f in feature_columns(m.reset_index()) if f in feature_columns(e.reset_index())]
+31 patients with both targets, 168 features; ICC(A,1), mass versus oedema-inclusive
+features differing at q=0.05: 126 of 168
+ICC(A,1) median 0.89; lower bound >= 0.90 in 50 features
+                         feature family  icc_a1  ci_lower  ci_upper  median_rel_diff     p  p_bh
+                    morph_volume  morph   0.750     0.476     0.881            0.261 0.000 0.000
+                       stat_mean   stat   0.928     0.677     0.975           -0.078 0.000 0.000
+                        stat_p90   stat   0.991     0.948     0.997           -0.030 0.000 0.000
+                        stat_max   stat   0.997     0.994     0.999            0.000 0.180 0.211
+cm_contrast_d1_3d_v_mrg_fbs_w0.5     cm   0.988     0.974     0.994           -0.026 0.195 0.228
+          szm_zs_var_3d_fbs_w0.5    szm   0.478     0.165     0.706            0.448 0.000 0.000

@@ -1,0 +1,10 @@
+{
+ "clinical_file": "INFOclinical_STS.xlsx",
+ "clinical_sha256": "803a63af880cb82dcc35f8dedd7369f0b160396a9b55e5675450cd3c744391ce",
+ "series_manifest": "sts/manifest.csv",
+ "n_patients_downloaded": 51,
+ "n_eligible": 50,
+ "excluded": [
+  "STS_046"
+ ]
+}

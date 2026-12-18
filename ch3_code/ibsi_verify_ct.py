@@ -1,8 +1,10 @@
-"""Run the IBSI 1 CT radiomics phantom under the published configurations A, C, D and E.
+"""Run the IBSI 1 CT radiomics phantom under the published configurations A to E (B added 6 November 2026,
+settings from test_ibsi_1_chest_config_b in the MIRP test suite).
 
 Settings reproduce IBSI 1 manual Table 5.1 as implemented in the MIRP test suite. The CT phantom is
 CC BY-NC 3.0 and is used here only as a verification input; it is never reproduced as an image.
-Usage: python ibsi_verify_ct.py <ct_phantom_dir> <out_dir> [configs]
+Usage: python ibsi_verify_ct.py <ct_phantom_dir> <out_dir> [configs] [exact] [families]
+'families' defaults to all; the exact setting changes only Moran's I and Geary's C (morphological family).
 """
 import sys
 
@@ -23,6 +25,10 @@ CONF = {
     'a': dict(by_slice=True, interp={}, reseg=dict(resegmentation_intensity_range=[-500.0, 400.0]),
               feat=dict(base_discretisation_method="fixed_bin_size", base_discretisation_bin_width=25.0,
                         ivh_discretisation_method="none"), m=M2, z=["2d", "2.5d"]),
+    'b': dict(by_slice=True, interp=dict(spline_order=1, new_spacing=2.0),
+              reseg=dict(resegmentation_intensity_range=[-500.0, 400.0]),
+              feat=dict(base_discretisation_method="fixed_bin_number", base_discretisation_n_bins=32,
+                        ivh_discretisation_method="none"), m=M2, z=["2d", "2.5d"]),
     'c': dict(by_slice=False, interp=dict(spline_order=1, new_spacing=2.0),
               reseg=dict(resegmentation_intensity_range=[-1000.0, 400.0]),
               feat=dict(base_discretisation_method="fixed_bin_size", base_discretisation_bin_width=25.0,
@@ -38,11 +44,12 @@ CONF = {
 phantom, out_dir = sys.argv[1:3]
 which = sys.argv[3] if len(sys.argv) > 3 else 'acde'
 exact = len(sys.argv) > 4 and sys.argv[4] == 'exact'
+families = sys.argv[5] if len(sys.argv) > 5 else 'all'
 for c in which:
     k = CONF[c]
     g = GeneralSettingsClass(by_slice=k['by_slice'])
     f = FeatureExtractionSettingsClass(
-        by_slice=k['by_slice'], no_approximation=exact, base_feature_families="all", glcm_distance=1.0,
+        by_slice=k['by_slice'], no_approximation=exact, base_feature_families=families, glcm_distance=1.0,
         glcm_spatial_method=k['m'], glrlm_spatial_method=k['m'], glszm_spatial_method=k['z'],
         gldzm_spatial_method=k['z'], ngtdm_spatial_method=k['z'], ngldm_distance=1.0,
         ngldm_spatial_method=k['z'], ngldm_difference_level=0.0, **k['feat'])

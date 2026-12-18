@@ -52,7 +52,8 @@ use bounded.
 ## Verify the software
 
 - Digital phantom: `python ch3_code/ibsi_verify_digital.py ch3_code/reference_data/ibsi_1_digital_phantom ch3_code/reference_values/ibsi_1_dig_phantom.csv <out.csv>`.
-- CT configurations A, C, D and E: `python ch3_code/ibsi_verify_ct.py <ct_phantom_dir> <out_dir>`. The IBSI CT
+- CT configurations A to E: `python ch3_code/ibsi_verify_ct.py <ct_phantom_dir> <out_dir> [configs] [exact] [families]`
+  (default `acde`; add `b` for configuration B, `exact` to compute Moran's I and Geary's C without approximation). The IBSI CT
   radiomics phantom and its reference values are released under CC BY-NC 3.0 and are not redistributed here;
   download them from https://github.com/theibsi/data_sets.
 - SUV: `ch3_code/suv_dro_check.py` against the IBSI-SUV digital reference objects

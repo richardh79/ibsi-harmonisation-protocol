@@ -107,7 +107,7 @@ def figure1():
                     mutation_scale=7, shrinkA=0, shrinkB=0.6))
 
     yi, ym = 41, 21            # image lane, mask lane
-    node('pet', 8.5, yi, 'PET image\n(counts)', 15, fill='#ececec', bold=True)
+    node('pet', 8.5, yi, 'PET image\n(Bq/ml)', 15, fill='#ececec', bold=True)
     node('con', 8.5, ym, 'Contour', 15, fill='#ececec', bold=True)
     node('suv', 25.5, yi, 'SUV\nconversion', 14.5)
     node('ii', 42.5, yi, 'Image\ninterpolation', 15)

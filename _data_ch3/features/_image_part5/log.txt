@@ -1,6 +1,0 @@
-image STS_006 (24, 205)
-image STS_016 (24, 205)
-image STS_026 (24, 205)
-image STS_036 (24, 205)
-image STS_047 (24, 205)
-done

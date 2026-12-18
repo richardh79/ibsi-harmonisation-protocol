@@ -1,4 +1,4 @@
-"""Contact sheet of every patient: coronal SUV slice through the ROI centroid with the contour (review only).
+"""Contact sheet of every patient: coronal SUV slice through the ROI centroid with the contour (visual quality control).
 
 Usage: python contour_qc_sheet.py <sts_root> <roi> <out_png>
 """

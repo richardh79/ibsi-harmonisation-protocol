@@ -6,9 +6,8 @@ uniform voxel spacing (it warns on the anisotropic native PET grid):
          randomisation, REPS repetitions; the image is unchanged, only the ROI moves
   image  (acquisition-like robustness, 3.4): rotation by ANGLES x translation by fractions SHIFT of a voxel
          along each axis; image and contour move together and are re-interpolated
-Noise addition was tried and dropped: MIRP's automatic estimate on these SUV images was 0.00046 SUV (STS_002),
-orders of magnitude below visible PET noise, so the noised copies were identical to five significant figures.
-An estimated noise level must be checked against the image before a noise perturbation is trusted.
+Noise addition is not used: MIRP's automatic noise estimate on these SUV images (0.00046 SUV for STS_002) is
+orders of magnitude below visible PET noise. Check an estimated noise level against the image before using it.
 Every perturbation value is a declared screening choice recorded in the output JSON, not a recommended default.
 These are robustness experiments, not repeatability: no second acquisition exists in this collection.
 Usage: python extract_perturbed.py <cohort_table.csv> <sts_root> <out_dir> <mask|image> <bin_width> [patients...]

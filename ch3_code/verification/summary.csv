@@ -1,7 +1,12 @@
-run,match,mismatch,no reference value / not computed,diagnostic not exported
-ct_a,344,2,5,60
-ct_c,208,2,5,60
-ct_c_exact,210,0,5,60
-ct_d,208,2,5,60
-ct_e,208,2,5,60
-digital,482,0,5,0
+run,match,mismatch,no reference value / not computed,diagnostic not exported,mismatched features,scope
+digital,482,0,5,0,,all families
+ct_a,344,2,5,60,morph_moran_i morph_geary_c,all families
+ct_a_exact,346,0,5,60,,all families
+ct_b,345,1,5,60,morph_moran_i,all families
+ct_b_exact,25,0,326,60,,morphological family only (the exact option changes only Moran I and Geary C)
+ct_c,208,2,5,60,morph_moran_i morph_geary_c,all families
+ct_c_exact,210,0,5,60,,all families
+ct_d,208,2,5,60,morph_moran_i morph_geary_c,all families
+ct_d_exact,210,0,5,60,,all families
+ct_e,208,2,5,60,morph_moran_i morph_geary_c,all families
+ct_e_exact,210,0,5,60,,all families

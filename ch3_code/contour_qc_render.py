@@ -1,4 +1,4 @@
-"""Render PET with the propagated GTV contour for visual quality control (review only, never shipped).
+"""Render PET with the propagated GTV contour for visual quality control (visual quality control).
 
 Three orthogonal SUV slices through the ROI centroid, contour outlined, one PNG per patient.
 Usage: python contour_qc_render.py <sts_root> <roi> <out_dir> <patient> [<patient> ...]

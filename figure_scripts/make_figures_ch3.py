@@ -1,15 +1,17 @@
 """Generate the figures for "Feature Harmonisation, Reproducibility, and the IBSI" (chapter 3).
 
-Fig 4  computed: ComBat on simulated data with a known truth, five design scenarios.
-       Message: ComBat removes a batch effect without harming biology only when its conditions hold; a pooled
-       check can pass while harmonisation has failed, and a confounded design must stop.
-       Data of record: ch3_code/results/simulation_combat_summary.csv (simulate_combat.py, seed 20261102).
+Fig 1  schematic: the IBSI extraction chain and the reference data that verify each part.
+Fig 2  computed: the IBSI 1 digital phantom and one worked co-occurrence matrix (ch3_code/reference_data).
+Fig 3  computed: sensitivity of features to the contour, case STS_032 and all 50 patients
+       (_data_ch3/features/fig3_STS_032.npz, ch3_code/results/robust_mask_fbs0.5_size.csv).
+Fig 4  computed: ComBat on simulated data with a known truth, five design scenarios
+       (ch3_code/results/simulation_combat_summary.csv, simulate_combat.py, seed 20261102).
 
 Every number drawn is read from a result file; nothing is typed. Each run prints a ledger of the drawn values
 so the captions can be checked against the data. Greyscale encoding throughout (the volume prints in black and
-white): methods differ by marker shape and fill, pooled and within-stratum effect sizes by line style.
+white). Figures are written as EPS, PNG and TIFF to the output folder, which is created if missing.
 
-Usage: python make_figures_ch3.py [fig4 ...]
+Usage: python figure_scripts/make_figures_ch3.py [fig1 fig2 fig3 fig4]
 """
 import re
 import sys
@@ -23,9 +25,10 @@ import pandas as pd
 from PIL import Image
 
 ROOT = Path(__file__).parent.parent
-OUT = ROOT / 'chapter 3'
+OUT = ROOT / 'figures'
+OUT.mkdir(parents=True, exist_ok=True)
 RES = ROOT / 'ch3_code' / 'results'
-AUTHOR = 'Dr Abdulrahman Nasser Al Mopti'
+AUTHOR = 'Dr Abdulrahman Al Mopti'
 
 for fam in ('Times New Roman', 'Nimbus Roman', 'DejaVu Serif'):
     if any(f.name == fam for f in matplotlib.font_manager.fontManager.ttflist):

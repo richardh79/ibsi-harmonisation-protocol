@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 _data_ch3/sts/
 env/
+_data_ch3/features_unfiltered/
+_data_ch3/null_crossfit/
+figures/
+_data_ch3/features/_image_part*/

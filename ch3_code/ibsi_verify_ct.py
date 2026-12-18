@@ -1,5 +1,5 @@
-"""Run the IBSI 1 CT radiomics phantom under the published configurations A to E (B added 6 November 2026,
-settings from test_ibsi_1_chest_config_b in the MIRP test suite).
+"""Run the IBSI 1 CT radiomics phantom under the published configurations A to E
+(configuration B settings follow test_ibsi_1_chest_config_b in the MIRP test suite).
 
 Settings reproduce IBSI 1 manual Table 5.1 as implemented in the MIRP test suite. The CT phantom is
 CC BY-NC 3.0 and is used here only as a verification input; it is never reproduced as an image.

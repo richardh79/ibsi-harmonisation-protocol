@@ -1,7 +1,7 @@
 """Extract IBSI features for the worked-case cohort under a declared chain, one run per configuration.
 
 Chain (declared, recorded in the output):
-  data conversion   body-weight SUV, verified in gate 2 (MIRP route used here)
+  data conversion   body-weight SUV, MIRP route, verified against the IBSI-SUV reference objects (suv_dro_check.py)
   segmentation      GTV_Mass from the PET-grid RTSTRUCT, rasterised by MIRP
   interpolation     arm 'native': none; arm 'common': trilinear image, linear mask with partial-volume
                     threshold 0.5, isotropic spacing set to the coarsest acquired spacing in the cohort, so that

@@ -3,8 +3,28 @@ message: "If you use this code, please cite the chapter."
 title: "Feature harmonisation, reproducibility and IBSI: worked example"
 authors:
   - family-names: "Al Mopti"
-    given-names: "Abdulrahman Nasser"
+    given-names: "Abdulrahman"
     affiliation: "Department of Radiological Sciences, College of Applied Medical Sciences, Najran University"
+    orcid: "https://orcid.org/0009-0004-6513-4795"
+repository-code: "https://github.com/richardh79/ibsi-harmonisation-protocol"
 license: MIT
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-19"
+keywords:
+  - radiomics
+  - IBSI
+  - harmonisation
+  - ComBat
+  - PET/CT
+preferred-citation:
+  type: generic
+  title: "Feature Harmonisation, Reproducibility, and the Image Biomarker Standardisation Initiative (IBSI)"
+  authors:
+    - family-names: "Al Mopti"
+      given-names: "Abdulrahman"
+      orcid: "https://orcid.org/0009-0004-6513-4795"
+  collection-title: "Segmentation in Cancer Imaging: Principles, Protocols, and Applications"
+  collection-type: book
+  publisher:
+    name: "Springer"
+  notes: "Methods in Molecular Biology. In preparation."
